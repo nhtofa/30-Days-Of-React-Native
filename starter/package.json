@@ -1,0 +1,21 @@
+{
+  "name": "30-days-of-react-native-starter",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "doctor": "expo-doctor"
+  },
+  "dependencies": {
+    "expo": "56.0.11",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "@expo/vector-icons": "^15.0.3",
+    "expo-font": "~56.0.6"
+  },
+  "devDependencies": {}
+}

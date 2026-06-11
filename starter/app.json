@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "30 Days Of React Native",
+    "slug": "thirty-days-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic"
+  }
+}
