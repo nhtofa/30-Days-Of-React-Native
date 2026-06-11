@@ -26,6 +26,7 @@
   - [Modern React Native pattern](#modern-react-native-pattern)
   - [Production grade practices](#production-grade-practices)
   - [Exercises](#exercises)
+  - [Solution](#solution)
 
 ---
 
@@ -96,6 +97,11 @@ const styles = StyleSheet.create({
 1. Write a short production note about what can fail in a real app.
 2. Improve spacing, typography and color contrast.
 3. Run the available validation command and commit your solution.
+
+
+### Solution
+
+After trying the exercises yourself, compare your work with the reference solution: [Day 3 Solution](../solutions/day-03/README.md).
 
 🎉 CONGRATULATIONS ! 🎉
 
