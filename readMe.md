@@ -63,6 +63,7 @@
 - [Production mindset](#production-mindset)
 - [Starter app](#starter-app)
 - [Days](#days)
+- [Solutions](#solutions)
 
 ---
 
@@ -132,3 +133,8 @@ npm run start
 ## Days
 
 Start here: [Day 1 - React Native Overview](./01_Day_React_Native_Overview/01_react_native_overview.md)
+
+
+## Solutions
+
+Reference solutions for all exercises are available in [solutions/README.md](./solutions/README.md). Each day includes Level 1, Level 2 and Level 3 answers, an `App.js` implementation when useful, and a manual production checklist.
