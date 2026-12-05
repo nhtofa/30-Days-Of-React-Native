@@ -1,8 +1,5 @@
 <div align="center">
   <h1> 30 Days Of React Native: TypeScript</h1>
-  <a class="header-badge" target="_blank" href="https://github.com/nhtofa">
-  <img src="https://img.shields.io/badge/GitHub-nhtofa-181717?logo=github&style=social">
-  </a>
   <a class="header-badge" target="_blank" href="https://reactnative.dev/">
   <img src="https://img.shields.io/badge/React_Native-0.88.1-61DAFB?logo=react&style=flat">
   </a>
@@ -10,7 +7,7 @@
   <img src="https://img.shields.io/badge/Expo-58.1.1-000020?logo=expo&style=flat">
   </a>
 
-<sub>Author: <a href="https://github.com/nhtofa" target="_blank">nhtofa</a><br>
+<sub>
 <small>React Native 0.88.1, Expo 58.1.1, React 19.3.0</small></sub>
 </div>
 
