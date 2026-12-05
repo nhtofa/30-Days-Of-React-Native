@@ -2,7 +2,7 @@
 
 These are reference solutions for the exercises in the course. They follow the same mobile production rules as the lessons: safe areas, accessible UI, loading/error/empty states, platform notes and Expo validation.
 
-> Versions used by the starter app: React Native 0.85.3, Expo 56.0.11, React 19.2.3.
+> Versions used by the starter app: React Native 0.88.1, Expo 58.1.1, React 19.3.0.
 
 ## How to use
 

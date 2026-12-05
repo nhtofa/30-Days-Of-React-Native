@@ -10,7 +10,7 @@ export default function App() {
       <ScrollView contentContainerStyle={styles.container}>
         <Text style={styles.eyebrow}>30 Days Of React Native</Text>
         <Text style={styles.title}>Build production-grade mobile apps</Text>
-        <Text style={styles.subtitle}>React Native 0.85.3, Expo 56.0.11 and React 19.2.3</Text>
+        <Text style={styles.subtitle}>React Native 0.88.1, Expo 58.1.1 and React 19.3.0</Text>
         <View style={styles.card}>
           {days.map((day) => (
             <Text key={day} style={styles.item}>• {day}</Text>

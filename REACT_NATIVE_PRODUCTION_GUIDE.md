@@ -1,8 +1,8 @@
 # React Native Production Guide
 
-> This guide supports the 30 Days Of React Native lessons. It uses React Native 0.85.3, Expo 56.0.11, React 19.2.3 and React Navigation 7.3.1.
+> This guide supports the 30 Days Of React Native lessons. It uses React Native 0.88.1, Expo 58.1.1, React 19.3.0 and React Navigation 7.3.1.
 
-> Version note: npm showed standalone `react-native` 0.86.0, but Expo SDK 56 validates managed apps against React Native 0.85.3 and React 19.2.3. This course uses the Expo-verified stack so `expo-doctor` passes.
+> Version note: npm showed standalone `react-native` 0.86.0, but Expo SDK 58 validates managed apps against React Native 0.88.1 and React 19.3.0. This course uses the Expo-verified stack so `expo-doctor` passes.
 
 ## Recommended default stack
 

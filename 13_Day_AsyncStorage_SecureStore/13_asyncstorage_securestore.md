@@ -4,14 +4,14 @@
   <img src="https://img.shields.io/badge/GitHub-nhtofa-181717?logo=github&style=social">
   </a>
   <a class="header-badge" target="_blank" href="https://reactnative.dev/">
-  <img src="https://img.shields.io/badge/React_Native-0.85.3-61DAFB?logo=react&style=flat">
+  <img src="https://img.shields.io/badge/React_Native-0.88.1-61DAFB?logo=react&style=flat">
   </a>
   <a class="header-badge" target="_blank" href="https://expo.dev/">
-  <img src="https://img.shields.io/badge/Expo-56.0.11-000020?logo=expo&style=flat">
+  <img src="https://img.shields.io/badge/Expo-58.1.1-000020?logo=expo&style=flat">
   </a>
 
 <sub>Author: <a href="https://github.com/nhtofa" target="_blank">nhtofa</a><br>
-<small>React Native 0.85.3, Expo 56.0.11, React 19.2.3</small></sub>
+<small>React Native 0.88.1, Expo 58.1.1, React 19.3.0</small></sub>
 </div>
 
 [<< Day 12](../12_Day_Fetching_APIs/12_fetching_apis.md) | [Day 14 >>](../14_Day_Images_Icons_Assets/14_images_icons_assets.md)
@@ -34,7 +34,7 @@
 
 Persist simple state with AsyncStorage and secrets/tokens with SecureStore instead of plain storage.
 
-> React Native 0.85.3 update: this course uses the current React Native/Expo toolchain instead of old global CLI habits. Use `npx create-expo-app`, React 19.2.3, React Native 0.85.3, Expo 56.0.11, and production checks before sharing an app.
+> React Native 0.88.1 update: this course uses the current React Native/Expo toolchain instead of old global CLI habits. Use `npx create-expo-app`, React 19.3.0, React Native 0.88.1, Expo 58.1.1, and production checks before sharing an app.
 
 ### Learning goals
 
@@ -47,7 +47,7 @@ By the end of this day you should be able to:
 
 ### Core concepts
 
-- Use React Native 0.85.3 with React 19.2.3 and Expo 56.0.11 unless a native module requires bare workflow.
+- Use React Native 0.88.1 with React 19.3.0 and Expo 58.1.1 unless a native module requires bare workflow.
 - Prefer function components, hooks, explicit props, feature folders and accessible UI.
 - Design for Android and iOS differences: permissions, safe areas, gestures, fonts and keyboard behavior.
 

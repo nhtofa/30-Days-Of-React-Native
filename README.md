@@ -4,14 +4,14 @@
   <img src="https://img.shields.io/badge/GitHub-nhtofa-181717?logo=github&style=social">
   </a>
   <a class="header-badge" target="_blank" href="https://reactnative.dev/">
-  <img src="https://img.shields.io/badge/React_Native-0.85.3-61DAFB?logo=react&style=flat">
+  <img src="https://img.shields.io/badge/React_Native-0.88.1-61DAFB?logo=react&style=flat">
   </a>
   <a class="header-badge" target="_blank" href="https://expo.dev/">
-  <img src="https://img.shields.io/badge/Expo-56.0.11-000020?logo=expo&style=flat">
+  <img src="https://img.shields.io/badge/Expo-58.1.1-000020?logo=expo&style=flat">
   </a>
 
 <sub>Author: <a href="https://github.com/nhtofa" target="_blank">nhtofa</a><br>
-<small>React Native 0.85.3, Expo 56.0.11, React 19.2.3</small></sub>
+<small>React Native 0.88.1, Expo 58.1.1, React 19.3.0</small></sub>
 </div>
 
 [Day 1 >>](./01_Day_React_Native_Overview/01_react_native_overview.md)
@@ -67,7 +67,7 @@
 
 ---
 
-> Version note: npm showed standalone `react-native` 0.86.0, but Expo SDK 56 validates managed apps against React Native 0.85.3 and React 19.2.3. This course uses the Expo-verified stack so `expo-doctor` passes.
+> Version note: npm showed standalone `react-native` 0.86.0, but Expo SDK 58 validates managed apps against React Native 0.88.1 and React 19.3.0. This course uses the Expo-verified stack so `expo-doctor` passes.
 
 ## Introduction
 
@@ -75,9 +75,9 @@
 
 React Native lets you build Android and iOS apps using React. This course uses the current toolchain verified while creating the repo:
 
-- React Native: **0.85.3**
-- Expo: **56.0.11**
-- React: **19.2.3**
+- React Native: **0.88.1**
+- Expo: **58.1.1**
+- React: **19.3.0**
 - React Navigation: **7.3.1**
 
 ## Requirements
